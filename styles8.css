@@ -1,0 +1,58 @@
+.flex-row {
+display: flex;
+gap: 10px;
+}
+.flex-row .block {
+background: #004d99;
+color: white;
+padding: 20px;
+text-align: center;
+}
+.flex-grow {
+flex-grow: 1;
+}
+.flex-fixed {
+width: 200px;
+background: #0066cc;
+}
+.flex-auto {
+flex: 1;
+background: #0099ff;
+}
+
+button {
+padding: 10px 20px;
+background: #004d99;
+color: white;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+button:hover {
+background: #0066cc;
+}
+
+input {
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 5px;
+}
+input:focus {
+border: 2px solid #004d99;
+outline: none;
+}
+
+.grid-2x2 {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 10px;
+}
+.grid-2x2 .item {
+background: #004d99;
+color: white;
+padding: 20px;
+text-align: center;
+}
+.grid-2x2 .span-2 {
+grid-column: span 2;
+}
